@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Bloqueia os botões originais do controle enquanto o remapeamento Xbox está ativo, para o jogo não receber o botão duas vezes. Não lê nem grava nada da tela.</string>
+</resources>
