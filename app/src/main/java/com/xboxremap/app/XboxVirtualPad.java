@@ -17,7 +17,7 @@ public class XboxVirtualPad {
     public boolean isCreated() { return created; }
     public boolean create() {
         try {
-            fd = Os.open("/dev/uinput", OsConstants.O_RDWR);
+            fd = Os.open("/dev/uinput", OsConstants.O_RDWR, 0);
             // Aqui o GamepadUserService vai chamar o setup nativo
             // Por enquanto só abre o dispositivo, o ioctl vai no próximo pedaço
             created = (fd != null);
